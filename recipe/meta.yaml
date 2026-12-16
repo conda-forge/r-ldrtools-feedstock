@@ -3,7 +3,7 @@
 
 package:
   name: r-ldrtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cccceab012b7bab8957035a41799917491ac68259882cb734349f5ea7fbe8652
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
